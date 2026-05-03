@@ -1,0 +1,16 @@
+{
+  "name": "resilient-rural-data-system",
+  "version": "1.0.0",
+  "description": "A local-first data system that remains usable under unreliable rural network conditions",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

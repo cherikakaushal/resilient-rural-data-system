@@ -1,7 +1,7 @@
 {
-  "name": "resilient-rural-data-system",
+  "name": "crdn-climate-resilience-data-network",
   "version": "1.0.0",
-  "description": "A local-first data system that remains usable under unreliable rural network conditions",
+  "description": "Offline-first climate disaster observation frontend for research datasets and resilience analytics",
   "private": true,
   "scripts": {
     "dev": "next dev",
